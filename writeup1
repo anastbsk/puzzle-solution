@@ -1,0 +1,277 @@
+///jane street puzzle nov 2026 writeup///
+step uno Observe that shit!!!!
+
+The puzzle's very open to interpretation  seventy-six alphabetized letter groups, 
+nineteen emojis, a clue (11 12), and the title Pressure Points. 
+yes i counted fuck you 
+
+step zwei unscramble 
+num one get robot slaves:
+code snippet 
+
+"""
+for entry in entries:
+    key = sig(entry)
+    matches = lookup.get(key, [])
+    # Deduplicate
+    seen = set()
+    uniq = []
+    for m in matches:
+        if m.lower() not in seen:
+            seen.add(m.lower())
+            uniq.append(m)
+        print(f"  {entry}\n     {', '.join(uniq)}\n")
+    
+(real word dictionary did NOT help so i nuked it bc it was like 200+++ lines)
+""" (simplest version i could get with a okay result)
+you should be left with sum like ts:
+ 
+  AABCIILPTY
+     capability
+
+  AAGJRTU
+     jaguart
+
+  AAKNSS
+     kansas
+
+  ABIIILNSTTY
+     instability
+
+
+  ACDENO
+     canoed, deacon, acnode
+
+  ACEILP
+     epical
+
+  ACEILP
+     epical, plaice
+
+  ACRX
+     crax
+
+  AEEFGIKNPRRR
+     fingerpraker
+
+  AEEHNV
+     heaven
+
+  AEGHRT
+     gather
+
+  AEGILNRST
+     saltering
+
+  AEGILNRST
+     saltering, triangles
+
+  AEHHLT
+     health
+
+  AEQRSU
+     square
+
+  AEQRSU
+     square, quares
+
+  AGIJLOOT
+     jailgoot
+
+  AHTU
+     utah
+
+
+  AMNY
+     many, myna
+
+  AORTY
+     taory
+s
+
+  AST
+     sat, ats, tsa
+
+  BEQSSTUU
+     busuqets
+
+  CDENOOS
+     condoes
+
+  CEMRRUY
+     mercury
+
+  CIIMTV
+     victim
+
+  CORSS
+     cross
+
+  DIRT
+     dirt
+
+
+  DNOW
+     down, wond
+
+  
+  EEFIR
+     fiere, reife
+
+  
+  EEHRT
+     three, there, ether
+
+
+  EEIMSS
+     emesis, mieses, semeis
+
+  EFL
+     elf
+
+  EFL
+     elf, lef
+
+  EHMO
+     home
+
+  EHNORT
+     throne
+
+  EHNORT
+     throne, hornet
+
+  EHNORT
+     throne, hornet, nother
+
+  EINN
+     nine
+
+
+  ENRT
+     rent
+
+  ENRT
+     rent, tern
+
+  ESTW
+     west stew, wets
+
+  FIRST
+     first
+
+  GHIRT
+     right
+
+  GO
+     go
+
+  HOSTU
+     south, shout, thous
+
+  HPU
+     hup
+
+  IILNOSV
+     violins
+
+  IPTTU
+     putit
+
+  IX
+     xi
+
+  MOO
+     moo
+
+
+  NSU
+     sun, uns, nus
+
+  OPRT
+     port
+
+  OPRT
+     port, trop
+
+  SW
+     ws
+
+  T
+     t
+
+  V
+     v
+we need human review 100%
+
+#drei#
+ok since there are 76 words and 19 emojis:
+76/19=4 so we need to make groups with the emojis and words!!!!
+each set of four letter groups, when anagrammed,
+resolves into words that share a common theme. 
+
+ex SOUTH, WEST, DOWN, RIGHT, THREE, NINE, FIRST, HOME
+
+supports groups theory 
+
+What gives the structure away fully is the shape those four words take: 
+each group can be arranged at the points of a compass
+-future notes (also i just noticed pressure, diamonds, eh eh ehhhhh? *wink, wink*).
+ 
+NORTH and EAST are absent as clean anagrams, 
+but their letter groups appear as EHNORT and AST close, 
+Something has been added to one entry in each word,
+and something has been removed from another. 
+The emojis provide the ordering that allows the nineteen diamonds to be 
+sequenced into a table.
+
+manipulation time -/heh 
+Each of the nineteen groups has undergone these manipulations:
+ An extra letter has been inserted into the North element of that group.
+A letter has been removed from one of the remaining three words, 
+with the direction of the affected point noted explicitly.
+
+-funf
+Reading the extra letters in emoji order, positions one through nineteen, produces:
+ 
+ N E W E S T R O U G H E X C H A N G E -ps told you it was about diamonds
+
+The missing letters require a different grouping logic. 
+Rather than reading them in sequence, 
+they are sorted by which direction lost its letter:
+-seis
+East (rows 1 through 6): LEUVEN
+West (rows 7 through 11): GHENT
+South (rows 12 through 19): BRUSSELS
+
+3 random cities right, riiighttt? eh eh????
+
+-finito
+source wikipedia
+The Flemish Diamond (Dutch: Vlaamse Ruit) 
+is the Flemish reference to a network of four metropolitan areas in Belgium
+can you take a wild guess?
+Brussels, Ghent, Antwerp and Leuven 
+wait wait antwerp???
+big jane did not name drop that in the puzzle??????
+still the question remains:
+what is the  NEWEST ROUGH EXCHANGE?
+well a quick google search showed:
+Antwerpsche Diamantkring
+
+and guess where it issss????
+thats right!!!!!
+antwerp
+wait let me count
+first word: 11
+second:12 
+boom too ez
+w puzzle lemme wait for the official solution tho
+
+-update at like 3 december (birthday btw):
+from jane street:
+Congrats to those that spent enough pressure and time to forge diamonds 
+out of this puzzle’s raw materials!
+lol
+
+-niche anime rec: linebarrers of iron!-
